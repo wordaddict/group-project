@@ -23,3 +23,6 @@ make build
 ```sh
 ./scheduler_sim test/system/inputs/sample_processes.txt --algo rr --quantum 2 --ctx 1 --verbose
 ```
+
+
+presentation slides link: https://gamma.app/docs/Advanced-CPU-Scheduler-Simulator-k35b84s6ynk27uf
